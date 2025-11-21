@@ -1,0 +1,13 @@
+geopandas
+pandas
+numpy
+scipy
+shapely
+scikit-learn
+torch
+torchvision
+tqdm
+pyproj
+rasterio
+matplotlib
+joblib

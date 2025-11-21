@@ -5,27 +5,24 @@ This project implements a CNN-LSTM based model for equitable crisis prediction u
 The goal is to predict regional crisis severity (e.g., healthcare, environmental, or socio-economic) while ensuring fairness across population groups using a soft False Negative Rate (FNR) fairness constraint.
 
 ⚙️ Project Structure :
+```text
 Chennai-Project/
-│
 ├── data/
-│   ├── census_tracts.zip         # Input census data
-│   ├── air/
-│   │   ├── no2.csv
-│   │   ├── o3.csv
-│   │   ├── pm25.csv
-│   ├── sdoh.csv                  # Social determinants of health data
-│   └── panel.parquet             # Combined dataset (not uploaded)
-│
+│   ├── census_tracts.zip       # Input census data
+│   ├── sdoh.csv                # Social determinants of health data
+│   ├── panel.parquet           # Combined dataset (generated via script)
+│   └── air/
+│       ├── no2.csv
+│       ├── o3.csv
+│       └── pm25.csv
 ├── src/
-│   ├── data_prep.py              # Builds the panel.parquet file
-│   ├── model.py                  # CNN-LSTM + fairness-aware loss
-│   ├── train.py                  # Model training script
-│   ├── test.py                   # Evaluation script
-│
+│   ├── data_prep.py            # Builds the panel.parquet file
+│   ├── model.py                # CNN-LSTM architecture + fairness loss
+│   ├── train.py                # Model training script
+│   └── test.py                 # Evaluation script
 ├── models/
-│   ├── cnn_lstm_checkpoint.pt    # Saved model (after training)
-│   └── scaler_static.pkl         # Scaler for static features
-│
+│   ├── cnn_lstm_checkpoint.pt  # Saved model weights (after training)
+│   └── scaler_static.pkl       # Scaler for static features
 └── README.md
 
 
